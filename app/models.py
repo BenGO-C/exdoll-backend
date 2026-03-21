@@ -1,4 +1,4 @@
-from sqlalchemy import Column, String, Integer, DateTime, ForeignKey, Boolean, Text, ARRAY
+from sqlalchemy import Column, String, Integer, DateTime, ForeignKey, Boolean, Text, ARRAY, JSON
 from sqlalchemy.orm import relationship
 from sqlalchemy.sql import func
 import uuid
@@ -68,4 +68,3 @@ class Install(Base):
 
     user = relationship("User", back_populates="installs")
     asset = relationship("Asset", back_populates="installs")
-talls")
